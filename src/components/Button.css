@@ -1,0 +1,105 @@
+.btn {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  box-shadow: var(--shadow-control);
+  cursor: pointer;
+  display: inline-flex;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-button);
+  gap: 8px;
+  justify-content: center;
+  line-height: var(--line-height-button);
+  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.btn--md {
+  min-height: 44px;
+  padding: 12px 24px;
+}
+
+.btn--lg {
+  min-height: 48px;
+  padding: 14px 24px;
+}
+
+.btn--no-icon {
+  gap: 0;
+}
+
+.btn__label {
+  white-space: nowrap;
+}
+
+.btn__icon {
+  display: block;
+  flex-shrink: 0;
+  height: 20px;
+  object-fit: contain;
+  width: 20px;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+}
+
+.btn--fill {
+  background-image: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-gradient-end) 100%);
+  border-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.btn--fill.btn--hover {
+  background: var(--color-primary-600);
+  border-color: var(--color-primary-600);
+}
+
+.btn--fill.btn--default:hover {
+  background: var(--color-primary-600);
+  border-color: var(--color-primary-600);
+}
+
+.btn--fill.btn--focused {
+  box-shadow: 0 0 0 4px var(--focus-ring-fill);
+}
+
+.btn--fill.btn--default:focus-visible {
+  box-shadow: 0 0 0 4px var(--focus-ring-fill);
+}
+
+.btn--fill.btn--disabled {
+  background: var(--color-primary-100);
+  border-color: var(--color-primary-100);
+  color: var(--color-disabled-foreground);
+  cursor: not-allowed;
+}
+
+.btn--stroke {
+  background: var(--color-surface);
+  border-color: var(--color-gray-300);
+  color: var(--color-gray-700);
+}
+
+.btn--stroke.btn--hover {
+  background: var(--color-gray-50);
+}
+
+.btn--stroke.btn--default:hover {
+  background: var(--color-gray-50);
+}
+
+.btn--stroke.btn--focused {
+  box-shadow: var(--shadow-control), 0 0 0 4px var(--focus-ring-stroke);
+}
+
+.btn--stroke.btn--default:focus-visible {
+  box-shadow: var(--shadow-control), 0 0 0 4px var(--focus-ring-stroke);
+}
+
+.btn--stroke.btn--disabled {
+  background: var(--color-surface);
+  border-color: var(--color-gray-100);
+  color: var(--color-gray-300);
+  cursor: not-allowed;
+}

@@ -1,0 +1,44 @@
+Display xl/Regular|Public Sans|Regular|72|72px|0%
+Display xl/Medium|Public Sans|Medium|60|72px|0%
+Display xl/Semibold|Public Sans|SemiBold|60|72px|0%
+Display xl/Bold|Public Sans|Bold|60|72px|0%
+Display lg/Regular|Public Sans|Regular|48|60px|0%
+Display lg/Medium|Public Sans|Medium|48|60px|0%
+Display lg/Semibold|Public Sans|SemiBold|48|60px|0%
+Display lg/Bold|Public Sans|Bold|48|60px|0%
+Display md/Regular|Public Sans|Regular|36|44px|0%
+Display md/Medium|Public Sans|Medium|36|44px|0%
+Display md/Semibold|Public Sans|SemiBold|36|44px|0%
+Display md/Bold|Public Sans|Bold|36|44px|0%
+Display sm/Regular|Public Sans|Regular|30|38px|0%
+Display sm/Medium|Public Sans|Medium|30|38px|0%
+Display sm/Semibold|Public Sans|SemiBold|30|38px|0%
+Display sm/Bold|Public Sans|Bold|30|38px|0%
+Display xs/Regular|Public Sans|Regular|24|32px|0%
+Display xs/Medium|Public Sans|Medium|24|32px|0%
+Display xs/Semibold|Public Sans|SemiBold|24|32px|0%
+Display xs/Bold|Public Sans|Bold|24|32px|0%
+Text xl/Regular|Public Sans|Regular|20|30px|0%
+Text xl/Medium|Public Sans|Medium|20|30px|0%
+Text xl/Semibold|Public Sans|SemiBold|20|30px|0%
+Text xl/bold|Public Sans|Bold|20|30px|0%
+Text lg/Regular|Public Sans|Regular|18|28px|0%
+Text lg/Medium|Public Sans|Medium|18|28px|0%
+Text lg/Semibold|Public Sans|SemiBold|18|28px|0%
+Text lg/Bold|Public Sans|Bold|18|28px|0%
+Text md/Regular|Public Sans|Regular|16|24px|0%
+Text md/Medium|Public Sans|Medium|16|24px|0%
+Text md/Semibold|Public Sans|SemiBold|16|24px|0%
+Text md/Bold|Public Sans|Bold|16|24px|0%
+Text sm/Regular|Public Sans|Regular|14|20px|0%
+Text sm/Medium|Public Sans|Medium|14|20px|0%
+Text sm/Semibold|Public Sans|SemiBold|14|20px|0%
+Text sm/Bold|Public Sans|Bold|14|20px|0%
+Text xs/Regular|Public Sans|Regular|12|18px|0%
+Text xs/Medium|Public Sans|Medium|12|18px|0%
+Text xs/Semibold|Public Sans|SemiBold|12|18px|0%
+Text xs/Bold|Public Sans|Bold|12|18px|0%
+Text xs/Display 2xl/Regular|Public Sans|Regular|72|90px|0%
+Text xs/Display 2xl/Medium|Public Sans|Medium|72|90px|0%
+Text xs/Display 2xl/Semibold|Public Sans|SemiBold|72|90px|0%
+Text xs/Display 2xl/Bold|Public Sans|Bold|72|90px|0%

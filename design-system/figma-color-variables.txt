@@ -1,0 +1,207 @@
+Collection 1|AI Chat/Code Generator Input Facein Effect 1|Light=#FFFFFF00;Dark=#171F2F00
+Collection 1|AI Chat/Code Generator Input Facein Effect 2|Light=#FFFFFFFF;Dark=#171F2FFF
+Collection 1|AI Chat/Sidebar fade gradient shade 2|Light=#FFFFFF00;Dark=#10182800
+Collection 1|File Manager/Icon bg 1|Light=#12B76A14;Dark=#12B76A14
+Collection 1|File Manager/Icon bg 2|Light=#EE46BC14;Dark=#EE46BC14
+Collection 1|File Manager/Icon bg 3|Light=#0BA5EC14;Dark=#0BA5EC14
+Collection 1|File Manager/Icon bg 4|Light=#FB651414;Dark=#FB651414
+Collection 1|File Manager/Icon bg 5|Light=#F7900914;Dark=#F7900914
+Collection 1|File Manager/Icon bg 6|Light=#7A5AF814;Dark=#7A5AF814
+Colors|Black|Mode 1=#000000FF;Mode 2=#FFFFFFFF
+Colors|DArk Gray|Mode 1=#667085FF;Mode 2=#FFFFFFFF
+Colors|Light grsy|Mode 1=#778093FF;Mode 2=#FFFFFFFF
+Colors|Primary|Mode 1=#578AF4FF;Mode 2=#578AF4FF
+Colors|Secondary|Mode 1=#66BB99FF;Mode 2=#65BB95FF
+Colors|White|Mode 1=#FFFFFFFF;Mode 2=#FFFFFFFF
+Premitives|Black|Value=alias:VariableID:304:11528;Mode=alias:VariableID:304:11528
+Premitives|Colors/Blue/100|Value=#D1E9FFFF;Mode=#D1E9FFFF
+Premitives|Colors/Blue/200|Value=#B2DDFFFF;Mode=#B2DDFFFF
+Premitives|Colors/Blue/25|Value=#F5FAFFFF;Mode=#F5FAFFFF
+Premitives|Colors/Blue/300|Value=#84CAFFFF;Mode=#84CAFFFF
+Premitives|Colors/Blue/400|Value=#53B1FDFF;Mode=#53B1FDFF
+Premitives|Colors/Blue/500|Value=#2E90FAFF;Mode=#2E90FAFF
+Premitives|Colors/Blue/50|Value=#EFF8FFFF;Mode=#EFF8FFFF
+Premitives|Colors/Blue/600|Value=#1570EFFF;Mode=#1570EFFF
+Premitives|Colors/Blue/700|Value=#175CD3FF;Mode=#175CD3FF
+Premitives|Colors/Blue/800|Value=#1849A9FF;Mode=#1849A9FF
+Premitives|Colors/Blue/900|Value=#194185FF;Mode=#194185FF
+Premitives|Colors/Blue/950|Value=#102A56FF;Mode=#102A56FF
+Premitives|Colors/Bluegray/100|Value=#EAECF5FF;Mode=#EAECF5FF
+Premitives|Colors/Bluegray/200|Value=#C8CCE5FF;Mode=#C8CCE5FF
+Premitives|Colors/Bluegray/25|Value=#FCFCFDFF;Mode=#FCFCFDFF
+Premitives|Colors/Bluegray/300|Value=#9EA5D1FF;Mode=#9EA5D1FF
+Premitives|Colors/Bluegray/400|Value=#717BBCFF;Mode=#717BBCFF
+Premitives|Colors/Bluegray/500|Value=#4E5BA6FF;Mode=#4E5BA6FF
+Premitives|Colors/Bluegray/50|Value=#F8F9FCFF;Mode=#F8F9FCFF
+Premitives|Colors/Bluegray/600|Value=#3E4784FF;Mode=#3E4784FF
+Premitives|Colors/Bluegray/700|Value=#363F72FF;Mode=#363F72FF
+Premitives|Colors/Bluegray/800|Value=#293056FF;Mode=#293056FF
+Premitives|Colors/Bluegray/900|Value=#101323FF;Mode=#101323FF
+Premitives|Colors/Bluegray/950|Value=#0D0F1CFF;Mode=#0D0F1CFF
+Premitives|Colors/Bluelight/100|Value=#E0F2FEFF;Mode=#E0F2FEFF
+Premitives|Colors/Bluelight/200|Value=#B9E6FEFF;Mode=#B9E6FEFF
+Premitives|Colors/Bluelight/25|Value=#F5FBFFFF;Mode=#F5FBFFFF
+Premitives|Colors/Bluelight/300|Value=#7CD4FDFF;Mode=#7CD4FDFF
+Premitives|Colors/Bluelight/400|Value=#36BFFAFF;Mode=#36BFFAFF
+Premitives|Colors/Bluelight/500|Value=#0BA5ECFF;Mode=#0BA5ECFF
+Premitives|Colors/Bluelight/50|Value=#F0F9FFFF;Mode=#F0F9FFFF
+Premitives|Colors/Bluelight/600|Value=#0086C9FF;Mode=#0086C9FF
+Premitives|Colors/Bluelight/700|Value=#026AA2FF;Mode=#026AA2FF
+Premitives|Colors/Bluelight/800|Value=#065986FF;Mode=#065986FF
+Premitives|Colors/Bluelight/900|Value=#0B4A6FFF;Mode=#0B4A6FFF
+Premitives|Colors/Bluelight/950|Value=#062C41FF;Mode=#062C41FF
+Premitives|Colors/Brand Primary/100|Value=#B0CBEBFF;Mode=#B0CBEBFF
+Premitives|Colors/Brand Primary/200|Value=#8AB2E1FF;Mode=#8AB2E1FF
+Premitives|Colors/Brand Primary/25|Value=#F4F7FBFF;Mode=#F4F7FBFF
+Premitives|Colors/Brand Primary/300|Value=#548FD3FF;Mode=#548FD3FF
+Premitives|Colors/Brand Primary/400|Value=#3379CAFF;Mode=#3379CAFF
+Premitives|Colors/Brand Primary/500|Value=#0058BDFF;Mode=#0058BDFF
+Premitives|Colors/Brand Primary/50|Value=#E6EEF8FF;Mode=#E6EEF8FF
+Premitives|Colors/Brand Primary/600|Value=#0050ACFF;Mode=#0050ACFF
+Premitives|Colors/Brand Primary/700|Value=#003E86FF;Mode=#003E86FF
+Premitives|Colors/Brand Primary/800|Value=#003068FF;Mode=#003068FF
+Premitives|Colors/Brand Primary/900|Value=#00254FFF;Mode=#00254FFF
+Premitives|Colors/Brand Primary/950|Value=#001833FF;Mode=#001833FF
+Premitives|Colors/Brand Secondary/100|Value=#D0EADFFF;Mode=#D0EADFFF
+Premitives|Colors/Brand Secondary/200|Value=#B9E0D0FF;Mode=#B9E0D0FF
+Premitives|Colors/Brand Secondary/25|Value=#F8FCFAFF;Mode=#F8FCFAFF
+Premitives|Colors/Brand Secondary/300|Value=#98D1BBFF;Mode=#B9E0D0FF
+Premitives|Colors/Brand Secondary/400|Value=#85C9ADFF;Mode=#85C9ADFF
+Premitives|Colors/Brand Secondary/500|Value=#66BB99FF;Mode=#66BB99FF
+Premitives|Colors/Brand Secondary/50|Value=#F0F8F5FF;Mode=#F0F8F5FF
+Premitives|Colors/Brand Secondary/600|Value=#5DAA8BFF;Mode=#5DAA8BFF
+Premitives|Colors/Brand Secondary/700|Value=#48856DFF;Mode=#48856DFF
+Premitives|Colors/Brand Secondary/800|Value=#386754FF;Mode=#338866FF
+Premitives|Colors/Brand Secondary/900|Value=#2B4F40FF;Mode=#2B4F40FF
+Premitives|Colors/Brand Secondary/950|Value=#203B30FF;Mode=#203B30FF
+Premitives|Colors/Error/100|Value=#FEE4E2FF;Mode=#FEE4E2FF
+Premitives|Colors/Error/200|Value=#FECDCAFF;Mode=#FECDCAFF
+Premitives|Colors/Error/25|Value=#FFFBFAFF;Mode=#FFFBFAFF
+Premitives|Colors/Error/300|Value=#FDA29BFF;Mode=#FDA29BFF
+Premitives|Colors/Error/400|Value=#F97066FF;Mode=#F97066FF
+Premitives|Colors/Error/500|Value=#F04438FF;Mode=#F04438FF
+Premitives|Colors/Error/50|Value=#FEF3F2FF;Mode=#FEF3F2FF
+Premitives|Colors/Error/600|Value=#D92D20FF;Mode=#D92D20FF
+Premitives|Colors/Error/700|Value=#B42318FF;Mode=#B42318FF
+Premitives|Colors/Error/800|Value=#912018FF;Mode=#912018FF
+Premitives|Colors/Error/900|Value=#7A271AFF;Mode=#7A271AFF
+Premitives|Colors/Error/950|Value=#55160CFF;Mode=#55160CFF
+Premitives|Colors/Gray/100|Value=#F2F4F7FF;Mode=#F2F4F7FF
+Premitives|Colors/Gray/200|Value=#E4E7ECFF;Mode=#E4E7ECFF
+Premitives|Colors/Gray/25|Value=#FCFCFDFF;Mode=#FCFCFDFF
+Premitives|Colors/Gray/300|Value=#D0D5DDFF;Mode=#D0D5DDFF
+Premitives|Colors/Gray/400|Value=#98A2B3FF;Mode=#98A2B3FF
+Premitives|Colors/Gray/500|Value=#667085FF;Mode=#667085FF
+Premitives|Colors/Gray/50|Value=#F9FAFBFF;Mode=#F9FAFBFF
+Premitives|Colors/Gray/600|Value=#475467FF;Mode=#475467FF
+Premitives|Colors/Gray/700|Value=#344054FF;Mode=#344054FF
+Premitives|Colors/Gray/800|Value=#1D2939FF;Mode=#1D2939FF
+Premitives|Colors/Gray/900|Value=#101828FF;Mode=#101828FF
+Premitives|Colors/Gray/950|Value=#0C111DFF;Mode=#0C111DFF
+Premitives|Colors/Indigo/100|Value=#E0EAFFFF;Mode=#E0EAFFFF
+Premitives|Colors/Indigo/200|Value=#C7D7FEFF;Mode=#C7D7FEFF
+Premitives|Colors/Indigo/25|Value=#F5F8FFFF;Mode=#F5F8FFFF
+Premitives|Colors/Indigo/300|Value=#A4BCFDFF;Mode=#A4BCFDFF
+Premitives|Colors/Indigo/400|Value=#8098F9FF;Mode=#8098F9FF
+Premitives|Colors/Indigo/500|Value=#6172F3FF;Mode=#6172F3FF
+Premitives|Colors/Indigo/50|Value=#EEF4FFFF;Mode=#EEF4FFFF
+Premitives|Colors/Indigo/600|Value=#444CE7FF;Mode=#444CE7FF
+Premitives|Colors/Indigo/700|Value=#3538CDFF;Mode=#3538CDFF
+Premitives|Colors/Indigo/800|Value=#2D31A6FF;Mode=#2D31A6FF
+Premitives|Colors/Indigo/900|Value=#2D3282FF;Mode=#2D3282FF
+Premitives|Colors/Indigo/950|Value=#1F235BFF;Mode=#1F235BFF
+Premitives|Colors/Orange/100|Value=#FFEAD5FF;Mode=#FFEAD5FF
+Premitives|Colors/Orange/200|Value=#FDDCABFF;Mode=#FDDCABFF
+Premitives|Colors/Orange/25|Value=#FFFAF5FF;Mode=#FFFAF5FF
+Premitives|Colors/Orange/300|Value=#FEB273FF;Mode=#FEB273FF
+Premitives|Colors/Orange/400|Value=#FD853AFF;Mode=#FD853AFF
+Premitives|Colors/Orange/500|Value=#FB6514FF;Mode=#FB6514FF
+Premitives|Colors/Orange/50|Value=#FFF6EDFF;Mode=#FFF6EDFF
+Premitives|Colors/Orange/600|Value=#EC4A0AFF;Mode=#EC4A0AFF
+Premitives|Colors/Orange/700|Value=#C4320AFF;Mode=#C4320AFF
+Premitives|Colors/Orange/800|Value=#9C2A10FF;Mode=#9C2A10FF
+Premitives|Colors/Orange/900|Value=#7E2410FF;Mode=#7E2410FF
+Premitives|Colors/Orange/950|Value=#511C10FF;Mode=#511C10FF
+Premitives|Colors/Pink/100|Value=#FCE7F6FF;Mode=#FCE7F6FF
+Premitives|Colors/Pink/200|Value=#FCCEEEFF;Mode=#FCCEEEFF
+Premitives|Colors/Pink/25|Value=#FEF6FBFF;Mode=#FEF6FBFF
+Premitives|Colors/Pink/300|Value=#FAA7E0FF;Mode=#FAA7E0FF
+Premitives|Colors/Pink/400|Value=#F670C7FF;Mode=#F670C7FF
+Premitives|Colors/Pink/500|Value=#EE46BCFF;Mode=#EE46BCFF
+Premitives|Colors/Pink/50|Value=#FDF2FAFF;Mode=#FDF2FAFF
+Premitives|Colors/Pink/600|Value=#DD2590FF;Mode=#DD2590FF
+Premitives|Colors/Pink/700|Value=#C11574FF;Mode=#C11574FF
+Premitives|Colors/Pink/800|Value=#9E165FFF;Mode=#9E165FFF
+Premitives|Colors/Pink/900|Value=#851651FF;Mode=#851651FF
+Premitives|Colors/Pink/950|Value=#4E0D30FF;Mode=#4E0D30FF
+Premitives|Colors/Purple/100|Value=#EBE9FEFF;Mode=#EBE9FEFF
+Premitives|Colors/Purple/200|Value=#D9D6FEFF;Mode=#D9D6FEFF
+Premitives|Colors/Purple/25|Value=#FAFAFFFF;Mode=#FAFAFFFF
+Premitives|Colors/Purple/300|Value=#BDB4FEFF;Mode=#BDB4FEFF
+Premitives|Colors/Purple/400|Value=#9B8AFBFF;Mode=#9B8AFBFF
+Premitives|Colors/Purple/500|Value=#7A5AF8FF;Mode=#7A5AF8FF
+Premitives|Colors/Purple/50|Value=#F4F3FFFF;Mode=#F4F3FFFF
+Premitives|Colors/Purple/600|Value=#6938EFFF;Mode=#6938EFFF
+Premitives|Colors/Purple/700|Value=#5925DCFF;Mode=#5925DCFF
+Premitives|Colors/Purple/800|Value=#4A1FB8FF;Mode=#4A1FB8FF
+Premitives|Colors/Purple/900|Value=#3E1C96FF;Mode=#3E1C96FF
+Premitives|Colors/Purple/950|Value=#27115FFF;Mode=#27115FFF
+Premitives|Colors/Rose/100|Value=#FFE4E8FF;Mode=#FFE4E8FF
+Premitives|Colors/Rose/200|Value=#FECDD6FF;Mode=#FECDD6FF
+Premitives|Colors/Rose/25|Value=#FFF5F6FF;Mode=#FFF5F6FF
+Premitives|Colors/Rose/300|Value=#FEA3B4FF;Mode=#FEA3B4FF
+Premitives|Colors/Rose/400|Value=#FD6F8EFF;Mode=#FD6F8EFF
+Premitives|Colors/Rose/500|Value=#F63D68FF;Mode=#F63D68FF
+Premitives|Colors/Rose/50|Value=#FFF1F3FF;Mode=#FFF1F3FF
+Premitives|Colors/Rose/600|Value=#E31B54FF;Mode=#E31B54FF
+Premitives|Colors/Rose/700|Value=#C01048FF;Mode=#C01048FF
+Premitives|Colors/Rose/800|Value=#A11043FF;Mode=#A11043FF
+Premitives|Colors/Rose/900|Value=#89123EFF;Mode=#89123EFF
+Premitives|Colors/Rose/950|Value=#510B24FF;Mode=#510B24FF
+Premitives|Colors/Success/100|Value=#D1FADFFF;Mode=#D1FADFFF
+Premitives|Colors/Success/200|Value=#A6F4C5FF;Mode=#A6F4C5FF
+Premitives|Colors/Success/25|Value=#F6FEF9FF;Mode=#F6FEF9FF
+Premitives|Colors/Success/300|Value=#6CE9A6FF;Mode=#6CE9A6FF
+Premitives|Colors/Success/400|Value=#32D583FF;Mode=#32D583FF
+Premitives|Colors/Success/500|Value=#12B76AFF;Mode=#12B76AFF
+Premitives|Colors/Success/50|Value=#ECFDF3FF;Mode=#ECFDF3FF
+Premitives|Colors/Success/600|Value=#039855FF;Mode=#039855FF
+Premitives|Colors/Success/700|Value=#027A48FF;Mode=#027A48FF
+Premitives|Colors/Success/800|Value=#05603AFF;Mode=#05603AFF
+Premitives|Colors/Success/900|Value=#054F31FF;Mode=#054F31FF
+Premitives|Colors/Success/950|Value=#053321FF;Mode=#053321FF
+Premitives|Colors/Warning/100|Value=#FEF0C7FF;Mode=#FEF0C7FF
+Premitives|Colors/Warning/200|Value=#FEDF89FF;Mode=#FEDF89FF
+Premitives|Colors/Warning/25|Value=#FFFCF5FF;Mode=#FFFCF5FF
+Premitives|Colors/Warning/300|Value=#FEC84BFF;Mode=#FEC84BFF
+Premitives|Colors/Warning/400|Value=#FDB022FF;Mode=#FDB022FF
+Premitives|Colors/Warning/500|Value=#F79009FF;Mode=#F79009FF
+Premitives|Colors/Warning/50|Value=#FFFAEBFF;Mode=#FFFAEBFF
+Premitives|Colors/Warning/600|Value=#DC6803FF;Mode=#DC6803FF
+Premitives|Colors/Warning/700|Value=#B54708FF;Mode=#B54708FF
+Premitives|Colors/Warning/800|Value=#93370DFF;Mode=#93370DFF
+Premitives|Colors/Warning/900|Value=#7A2E0EFF;Mode=#7A2E0EFF
+Premitives|Colors/Warning/950|Value=#4E1D09FF;Mode=#4E1D09FF
+Premitives|Colors/White/1%|Value=#FFFFFF03;Mode=#FFFFFF03
+Premitives|Colors/White/10%|Value=#FFFFFF1A;Mode=#FFFFFF1A
+Premitives|Colors/White/100%|Value=#FFFFFFFF;Mode=#FFFFFFFF
+Premitives|Colors/White/15%|Value=#FFFFFF26;Mode=#FFFFFF26
+Premitives|Colors/White/20%|Value=#FFFFFF33;Mode=#FFFFFF33
+Premitives|Colors/White/3%|Value=#FFFFFF08;Mode=#FFFFFF08
+Premitives|Colors/White/30%|Value=#FFFFFF4D;Mode=#FFFFFF4D
+Premitives|Colors/White/40%|Value=#FFFFFF66;Mode=#FFFFFF66
+Premitives|Colors/White/5%|Value=#FFFFFF0D;Mode=#FFFFFF0D
+Premitives|Colors/White/50%|Value=#FFFFFF80;Mode=#FFFFFF80
+Premitives|Colors/White/60%|Value=#FFFFFF99;Mode=#FFFFFF99
+Premitives|Colors/White/70%|Value=#FFFFFFB2;Mode=#FFFFFFB2
+Premitives|Colors/White/80%|Value=#FFFFFFCC;Mode=#FFFFFFCC
+Premitives|Colors/White/90%|Value=#FFFFFFE5;Mode=#FFFFFFE5
+Premitives|Dark Gray|Value=#1A2231FF;Mode=#1A2231FF
+Premitives|White|Value=alias:VariableID:304:11505;Mode=alias:VariableID:304:11505
+Token|Text/Brand Color|Mode 1=alias:VariableID:304:11512
+Token|Text/CTA Text|Mode 1=alias:VariableID:417:1640
+Token|Text/Neutral Brand Color|Mode 1=alias:VariableID:304:11512
+Token|Text/Secondary Text Color|Mode 1=alias:VariableID:304:11524
+Token|Text/Tertiary Text Color|Mode 1=alias:VariableID:304:11523
+Token|Text/Text Color|Mode 1=alias:VariableID:304:11526
+Token|Text/Title Color|Mode 1=alias:VariableID:304:11527

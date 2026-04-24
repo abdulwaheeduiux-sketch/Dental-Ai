@@ -1,0 +1,74 @@
+.top-nav-bar {
+  align-items: center;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-gray-200);
+  display: flex;
+  height: 80px;
+  justify-content: space-between;
+  padding: 16px 80px;
+  width: 100%;
+}
+
+.top-nav-bar__logo {
+  display: block;
+  height: 22px;
+  width: auto;
+}
+
+.top-nav-bar__right {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.top-nav-bar__icon-btn {
+  align-items: center;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--color-gray-200);
+  border-radius: 30px;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+  padding: 13px;
+}
+
+.top-nav-bar__icon {
+  display: block;
+  height: 20px;
+  object-fit: contain;
+  width: 20px;
+}
+
+.top-nav-bar__profile-pill {
+  align-items: center;
+  backdrop-filter: blur(6px);
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--color-gray-200);
+  border-radius: 30px;
+  display: inline-flex;
+  gap: 16px;
+  padding: 7px 17px 7px 7px;
+}
+
+.top-nav-bar__avatar {
+  border-radius: 200px;
+  display: block;
+  height: 32px;
+  object-fit: cover;
+  width: 32px;
+}
+
+.top-nav-bar__name {
+  color: var(--color-gray-700);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-button);
+  line-height: var(--line-height-button);
+}
+
+@media (max-width: 960px) {
+  .top-nav-bar {
+    padding: 14px 20px;
+  }
+}
