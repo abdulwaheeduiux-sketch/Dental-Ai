@@ -6,6 +6,13 @@
   min-height: 100vh;
 }
 
+.profile-upload-toast {
+  position: fixed;
+  right: 24px;
+  top: 96px;
+  z-index: 6;
+}
+
 .profile-upload-topbar {
   position: sticky;
   top: 0;

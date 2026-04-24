@@ -41,10 +41,9 @@ const GOALS: GoalItem[] = [
   { key: "handling-clinical-scenarios", label: "Handling Clinical Scenarios" }
 ];
 
-const PRESELECTED_GOALS = new Set<GoalOption>(["answer-structure", "communication-with-patients"]);
-
 export default function ProfileSetupGoalSelectionScreen({ onBack, onNext }: ProfileSetupGoalSelectionScreenProps) {
-  const [selectedGoals, setSelectedGoals] = useState<Set<GoalOption>>(PRESELECTED_GOALS);
+  const [selectedGoals, setSelectedGoals] = useState<Set<GoalOption>>(new Set<GoalOption>());
+  const isNextEnabled = selectedGoals.size > 0;
 
   const toggleGoal = (goal: GoalOption) => {
     setSelectedGoals((current) => {
@@ -109,7 +108,14 @@ export default function ProfileSetupGoalSelectionScreen({ onBack, onNext }: Prof
 
           <div className="profile-goal-action-row">
             <Button className="profile-goal-back-btn" label="Back" size="lg" style="stroke" state="default" onClick={onBack} />
-            <Button className="profile-goal-next-btn" label="Next" size="lg" style="fill" state="default" onClick={onNext} />
+            <Button
+              className="profile-goal-next-btn"
+              label="Next"
+              size="lg"
+              style="fill"
+              state={isNextEnabled ? "default" : "disabled"}
+              onClick={isNextEnabled ? onNext : undefined}
+            />
           </div>
         </div>
       </section>

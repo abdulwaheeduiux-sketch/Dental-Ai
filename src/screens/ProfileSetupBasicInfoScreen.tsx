@@ -38,7 +38,8 @@ type ProfileSetupBasicInfoScreenProps = {
 };
 
 export default function ProfileSetupBasicInfoScreen({ onContinue }: ProfileSetupBasicInfoScreenProps) {
-  const [selectedOption, setSelectedOption] = useState<EducationOption>("recent-graduate");
+  const [selectedOption, setSelectedOption] = useState<EducationOption | null>(null);
+  const isContinueEnabled = selectedOption !== null;
 
   return (
     <main className="profile-setup-screen">
@@ -90,7 +91,14 @@ export default function ProfileSetupBasicInfoScreen({ onContinue }: ProfileSetup
 
           <div className="profile-setup-action-row">
             <span className="profile-setup-action-spacer" aria-hidden="true" />
-            <Button className="profile-setup-continue-btn" label="Continue" size="lg" style="fill" state="default" onClick={onContinue} />
+            <Button
+              className="profile-setup-continue-btn"
+              label="Continue"
+              size="lg"
+              style="fill"
+              state={isContinueEnabled ? "default" : "disabled"}
+              onClick={isContinueEnabled ? onContinue : undefined}
+            />
           </div>
         </div>
       </section>

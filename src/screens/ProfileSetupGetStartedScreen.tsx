@@ -11,6 +11,7 @@ import startIcon from "../assets/Icons/Get Started.svg";
 import arrowDownIcon from "../assets/Icons/Arrow-down.svg";
 import closeIcon from "../assets/Icons/close.svg";
 import pencilIcon from "../assets/Icons/pencil.svg";
+import type { ProfileSetupData } from "./ProfileSetupReadyScreen";
 import "./ProfileSetupGetStartedScreen.css";
 
 type StepItem = {
@@ -22,7 +23,7 @@ type StepItem = {
 
 type ProfileSetupGetStartedScreenProps = {
   onBack?: () => void;
-  onGetStarted?: () => void;
+  onGetStarted?: (profile: ProfileSetupData) => void;
 };
 
 type DropdownFieldProps = {
@@ -112,6 +113,15 @@ export default function ProfileSetupGetStartedScreen({ onBack, onGetStarted }: P
     if (event.key === "Backspace" && skillInput.length === 0 && skills.length > 0) {
       setSkills((current) => current.slice(0, -1));
     }
+  };
+
+  const submitProfile = () => {
+    onGetStarted?.({
+      degree: degree || "BDS",
+      experience: experience || "House Job – 1 Year",
+      name: name.trim() || "Dr. Sarah Baxter",
+      skills: skills.length > 0 ? skills : ["Restorative Dentistry"]
+    });
   };
 
   return (
@@ -233,7 +243,7 @@ export default function ProfileSetupGetStartedScreen({ onBack, onGetStarted }: P
               size="lg"
               style="fill"
               state="default"
-              onClick={onGetStarted}
+              onClick={submitProfile}
             />
           </div>
         </div>

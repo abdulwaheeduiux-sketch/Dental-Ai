@@ -1,7 +1,8 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import Button from "../components/Button";
 import TopNavBar from "../components/TopNavBar";
+import ToastNotification from "../components/ToastNotification";
 import basicInfoIcon from "../assets/Icons/Basic-Info.svg";
 import goalIcon from "../assets/Icons/Goal Selection.svg";
 import resumeIcon from "../assets/Icons/Upload Resume.svg";
@@ -34,7 +35,28 @@ const STEPS: StepItem[] = [
 export default function ProfileSetupUploadResumeScreen({ onBack, onNext, onSkip }: ProfileSetupUploadResumeScreenProps) {
   const [uploadedFileName, setUploadedFileName] = useState<string | null>(null);
   const [isProgressAnimating, setIsProgressAnimating] = useState(false);
+  const [isMissingFileToastVisible, setIsMissingFileToastVisible] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const toastTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
+    };
+  }, []);
+
+  const showMissingFileToast = () => {
+    setIsMissingFileToastVisible(true);
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+    }
+    toastTimerRef.current = window.setTimeout(() => {
+      setIsMissingFileToastVisible(false);
+      toastTimerRef.current = null;
+    }, 2600);
+  };
 
   const openPicker = () => {
     fileInputRef.current?.click();
@@ -47,6 +69,7 @@ export default function ProfileSetupUploadResumeScreen({ onBack, onNext, onSkip 
     }
     setUploadedFileName(file.name);
     setIsProgressAnimating(true);
+    setIsMissingFileToastVisible(false);
     window.setTimeout(() => setIsProgressAnimating(false), 1200);
   };
 
@@ -58,8 +81,25 @@ export default function ProfileSetupUploadResumeScreen({ onBack, onNext, onSkip 
     }
   };
 
+  const handleNextClick = () => {
+    if (!uploadedFileName) {
+      showMissingFileToast();
+      return;
+    }
+    onNext?.();
+  };
+
   return (
     <main className="profile-upload-screen">
+      {isMissingFileToastVisible ? (
+        <ToastNotification
+          className="profile-upload-toast"
+          variant="warning"
+          message="Upload a resume first or use Skip for Now."
+          onClose={() => setIsMissingFileToastVisible(false)}
+        />
+      ) : null}
+
       <TopNavBar className="profile-upload-topbar" />
 
       <section className="profile-upload-content">
@@ -139,7 +179,7 @@ export default function ProfileSetupUploadResumeScreen({ onBack, onNext, onSkip 
             <button type="button" className="profile-upload-skip-btn" onClick={onSkip}>
               Skip for Now
             </button>
-            <Button className="profile-upload-next-btn" label="Next" size="lg" style="fill" state="default" onClick={onNext} />
+            <Button className="profile-upload-next-btn" label="Next" size="lg" style="fill" state="default" onClick={handleNextClick} />
           </div>
         </div>
       </section>

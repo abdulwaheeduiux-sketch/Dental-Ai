@@ -2,7 +2,7 @@ import { useState, type ChangeEvent, type ReactNode } from "react";
 import "./InputField.css";
 import mailIconAsset from "../assets/Icons/messages.svg";
 import infoIconAsset from "../assets/Icons/info.svg";
-import successIconAsset from "../assets/Icons/check-mark-circle.svg";
+import successIconAsset from "../assets/Icons/Check-green.svg";
 import alertIconAsset from "../assets/Icons/error-2.svg";
 
 export type InputType = "default" | "error" | "success";

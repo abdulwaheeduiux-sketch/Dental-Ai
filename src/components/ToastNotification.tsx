@@ -1,7 +1,8 @@
+import type { CSSProperties } from "react";
 import closeIcon from "../assets/Icons/close.svg";
 import errorIcon from "../assets/Icons/error-4.svg";
 import infoIcon from "../assets/Icons/Info.svg";
-import successIcon from "../assets/Icons/check-mark-circle.svg";
+import successIcon from "../assets/Icons/Check-green.svg";
 import warningIcon from "../assets/Icons/error-6.svg";
 import "./ToastNotification.css";
 
@@ -12,6 +13,8 @@ type ToastNotificationProps = {
   message?: string;
   onClose?: () => void;
   className?: string;
+  durationMs?: number;
+  showTimer?: boolean;
 };
 
 const TOAST_COPY: Record<ToastVariant, string> = {
@@ -32,10 +35,13 @@ export default function ToastNotification({
   variant = "success",
   message,
   onClose,
-  className = ""
+  className = "",
+  durationMs = 2600,
+  showTimer = true
 }: ToastNotificationProps) {
   const rootClass = ["toast-notification", `toast-notification--${variant}`, className].filter(Boolean).join(" ");
   const text = message ?? TOAST_COPY[variant];
+  const timerStyle = { "--toast-duration": `${durationMs}ms` } as CSSProperties;
 
   return (
     <div className={rootClass} role="status" aria-live="polite">
@@ -54,6 +60,11 @@ export default function ToastNotification({
         >
           <img src={closeIcon} alt="" className="toast-notification__close-icon" aria-hidden="true" />
         </button>
+        {showTimer ? (
+          <span className="toast-notification__timer-track" aria-hidden="true">
+            <span className="toast-notification__timer-bar" style={timerStyle} />
+          </span>
+        ) : null}
       </div>
     </div>
   );

@@ -8,6 +8,7 @@ export type ButtonState = "default" | "hover" | "focused" | "disabled";
 
 export type ButtonProps = {
   label?: string;
+  hoverLabel?: string;
   size?: ButtonSize;
   style?: ButtonStyle;
   icon?: ButtonIcon;
@@ -23,6 +24,7 @@ function CubeIcon() {
 
 export default function Button({
   label = "Button Text",
+  hoverLabel,
   size = "md",
   style = "fill",
   icon = "none",
@@ -31,11 +33,14 @@ export default function Button({
   onClick,
   className = ""
 }: ButtonProps) {
+  const hasFlipLabel = style === "fill" && state !== "disabled";
+  const flipHoverLabel = hoverLabel ?? label;
   const classes = [
     "btn",
     `btn--${size}`,
     `btn--${style}`,
     `btn--${state}`,
+    hasFlipLabel ? "btn--flip-label" : "",
     icon === "none" ? "btn--no-icon" : "",
     className
   ]
@@ -47,7 +52,15 @@ export default function Button({
   return (
     <button type={type} className={classes} disabled={isDisabled} aria-disabled={isDisabled} onClick={onClick}>
       {icon === "left" ? <CubeIcon /> : null}
-      <span className="btn__label">{label}</span>
+      {hasFlipLabel ? (
+        <span className="btn__label-flip" aria-hidden="true">
+          <span className="btn__label btn__label--default">{label}</span>
+          <span className="btn__label btn__label--hover">{flipHoverLabel}</span>
+        </span>
+      ) : (
+        <span className="btn__label">{label}</span>
+      )}
+      {hasFlipLabel ? <span className="btn__label-sr">{label}</span> : null}
       {icon === "right" ? <CubeIcon /> : null}
     </button>
   );
